@@ -1,0 +1,23 @@
+# NBA Betting Agent - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Framework
+streamlit>=1.28.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# API Clients
+requests>=2.31.0
+wikipedia-api>=0.6.0
+nba-api>=1.2.1
+
+# AI/LLM
+openai>=1.0.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Note: Standard library imports (os, json, re, datetime, hashlib, pathlib, typing, difflib, dataclasses)
+# are part of Python and don't need to be installed
