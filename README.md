@@ -71,6 +71,12 @@ An AI-powered NBA betting assistant that provides comprehensive betting analysis
    - Player and team statistics
    - Historical matchup data
 
+9. **AI Guardrails & Security** 🛡️
+   - **Input Sanitization**: Protects against prompt injection and malicious control characters
+   - **Resource Management**: Strict token limits, context window management, and request timeouts
+   - **Reliability**: Exponential backoff retry logic for transient LLM API failures
+   - **Graceful Degradation**: Safe JSON parsing and fallback defaults to prevent crashes
+
 ## 🚀 Installation
 
 ### Prerequisites
@@ -234,6 +240,7 @@ Example arbitrage recommendation:
    - `select_best_odds()`: Identifies best prices across books
    - `llm_augment_answer()`: Generates AI betting recommendations
    - `_llm_model_probability_cached()`: Generates model probabilities and confidence breakdown
+   - `safe_llm_call()` & `sanitize_user_input()`: Security wrappers for handling LLM interactions
 
 3. **UI Components**:
    - Games list view: Browse upcoming matches
@@ -286,6 +293,7 @@ nba_qa_app/
 - API keys are stored in environment variables
 - Default API keys in code are for development only
 - Use your own API keys for production
+- All user inputs are sanitized to prevent prompt injection and handle API failures gracefully
 
 ## ⚠️ Responsible Gambling
 
